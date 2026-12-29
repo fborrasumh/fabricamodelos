@@ -38,6 +38,12 @@ pensado para estudiantes de secundaria y primeros cursos de grado.
 - Entrenamiento completo en 10–20 segundos en un portátil corriente. No requiere GPU,
   ni claves de API, ni conexión.
 
+## Novedades de esta versión
+
+- Tres idiomas: español, inglés y portugués, cada uno con su propio corpus de entrenamiento.
+- Los modelos guardados con la versión anterior se siguen cargando.
+- Nueva semilla de entrenamiento: con la anterior, el modelo respondía mal con frecuencia tras la etapa 5.
+
 ## Licencia
 
 MIT. Véase [LICENSE](LICENSE).
